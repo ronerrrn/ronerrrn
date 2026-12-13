@@ -8,7 +8,6 @@ I started my coding journey 4 years ago with Python. Since then, I've been build
 - ✉️ You can contact me at [dimakokluev@gmail.com](mailto:dimakokluev@gmail.com)
 - 🧠 Currently, I'm learning C++, Python, web development, and more
 
-[![Follow](https://img.shields.io/badge/FOLLOW_%40GEUPX-000000?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/geupx)
 
 <p align="left">
   <a href="https://skillicons.dev">
