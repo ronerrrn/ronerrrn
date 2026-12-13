@@ -4,9 +4,11 @@
 
 I started my coding journey 4 years ago with Python. Since then, I've been building Telegram bots and websites, constantly exploring new technologies and sharpening my skills across both backend and frontend development.
 
-- 🌍 I'm based in Nizhny Novgorod, Russia
-- ✉️ You can contact me at [dimakokluev@gmail.com](mailto:dimakokluev@gmail.com)
-- 🧠 Currently, I'm learning C++, Python, web development, and more
+* 📍 I live in Nizhny Novgorod, Russia
+* 💻 Current focus: C++, Python, and web development
+* 🤖 I enjoy building Telegram bots and modern websites
+* 🤝 Open to interesting pet projects and collaboration
+* 📫 Feel free to reach out at [dimakokluev@gmail.com](mailto:dimakokluev@gmail.com)
 
 
 <p align="left">
