@@ -2,7 +2,7 @@
 
 ## Aspiring Software & Web Developer
 
-I started my coding journey 4 years ago with Python. Since then, I've been building Telegram bots and websites, constantly exploring new technologies and sharpening my skills across both backend and frontend development.
+I started my coding journey 4 years ago with Python. Along the way, I've completed courses in Python, Qt Designer, and SQL, and gained hands-on experience building Telegram bots, desktop interfaces, and websites—constantly exploring new technologies across both backend and frontend development.
 
 * 📍 I live in Nizhny Novgorod, Russia
 * 💻 Current focus: C++, Python, and web development
@@ -13,7 +13,7 @@ I started my coding journey 4 years ago with Python. Since then, I've been build
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,c,python,html,css,qt" />
+    <img src="https://skillicons.dev/icons?i=cpp,c,python,html,css,qt,sqlite" />
   </a>
 </p>
 
