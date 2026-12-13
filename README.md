@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi 👋 My name is Dmitriy Koklyuev
 
-<!--
-**ronerrrn/ronerrrn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Aspiring Software & Web Developer
 
-Here are some ideas to get you started:
+I started my coding journey 4 years ago with Python. Since then, I've been building Telegram bots and websites, constantly exploring new technologies and sharpening my skills across both backend and frontend development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌍 I'm based in Nizhny Novgorod, Russia
+- ✉️ You can contact me at [dimakokluev@gmail.com](mailto:dimakokluev@gmail.com)
+- 🧠 Currently, I'm learning C++, Python, web development, and more
+
+[![Follow](https://img.shields.io/badge/FOLLOW_%40GEUPX-000000?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/geupx)
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cpp,c,python,html,css,qt" />
+  </a>
+</p>
+
+Socials
+
+<p align="left">
+  <a href="https://t.me/geupx" target="_blank">
+    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
+  </a>
+</p>
