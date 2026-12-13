@@ -1,4 +1,4 @@
-# Hi 👋 My name is Dmitriy Koklyuev
+# Yo 🤙 I'm Dima
 
 ## Aspiring Software & Web Developer
 
