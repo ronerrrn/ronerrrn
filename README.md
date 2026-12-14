@@ -1,6 +1,6 @@
 # Yo 🤙 I'm Dima
 
-## Aspiring Software & Web Developer
+## Software & Web Developer
 
 I started my coding journey 4 years ago with Python. Along the way, I've completed courses in Python, Qt Designer, and SQL, and gained hands-on experience building Telegram bots, desktop interfaces, and websites—constantly exploring new technologies across both backend and frontend development.
 
@@ -13,7 +13,7 @@ I started my coding journey 4 years ago with Python. Along the way, I've complet
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,c,python,html,css,qt,sqlite" />
+    <img src="https://skillicons.dev/icons?i=cpp,c,python,html,css,qt,sqlite,fastapi,docker" />
   </a>
 </p>
 
